@@ -11,8 +11,9 @@ Descarga el archivo `AVSF-Control-de-Costos-Portable.zip` desde la pestaña
 ## Uso
 
 1. Extrae el ZIP en una carpeta.
-2. Ejecuta `INICIAR.bat`.
-   - Ese archivo inicia la API local en `http://127.0.0.1:8081/api` y abre la app.
+2. Ejecuta `INICIAR.bat` o directamente `AVSF Control de Costos.exe`.
+   - La app inicia automáticamente su servidor local en `http://127.0.0.1:8081/api`.
+   - No hay que configurar dominios ni servidores remotos.
 3. Inicia sesión con los usuarios iniciales:
 
 | Correo | Contraseña |

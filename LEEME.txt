@@ -8,11 +8,9 @@ CÓMO USARLA
 1. Extrae el ZIP (si descargaste el archivo comprimido).
 2. Abre la carpeta Portable.
 3. Ejecuta "AVSF Control de Costos.exe" (o INICIAR.bat).
-4. En la pantalla de acceso:
-   - Si ya hay una API configurada, solo ingresa tus credenciales.
-   - Si es una máquina nueva, pulsa "▸ Configuración del servidor" y escribe la URL de la API de AVSF, por ejemplo:
-     https://tu-servidor.com/api
-   - Usuarios iniciales (si la base está recién creada):
+   - La app inicia automáticamente su servidor local en `http://127.0.0.1:8081/api`.
+   - No hay que escribir ningún dominio ni configurar servidores.
+4. En la pantalla de acceso, ingresa tus credenciales.
        admin@avsf.mx    / Avsf2026!
        captura1@avsf.mx / Avsf2026!
        captura2@avsf.mx / Avsf2026!
