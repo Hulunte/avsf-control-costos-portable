@@ -1,0 +1,46 @@
+AVSF CONTROL DE COSTOS — VERSIÓN PORTABLE (WINDOWS)
+=====================================================
+
+Esta carpeta contiene la aplicación de escritorio portable: no requiere instalación.
+
+CÓMO USARLA
+-----------
+1. Extrae el ZIP (si descargaste el archivo comprimido).
+2. Abre la carpeta Portable.
+3. Ejecuta "AVSF Control de Costos.exe" (o INICIAR.bat).
+4. En la pantalla de acceso:
+   - Si ya hay una API configurada, solo ingresa tus credenciales.
+   - Si es una máquina nueva, pulsa "▸ Configuración del servidor" y escribe la URL de la API de AVSF, por ejemplo:
+     https://tu-servidor.com/api
+   - Usuarios iniciales (si la base está recién creada):
+       admin@avsf.mx    / Avsf2026!
+       captura1@avsf.mx / Avsf2026!
+       captura2@avsf.mx / Avsf2026!
+
+IMPORTANTE
+----------
+Esta versión INCLUYE un servidor API local (PHP portable + SQLite) y una base vacía.
+No necesitas instalar PHP, MySQL ni configurar nada: ejecuta INICIAR.bat y la app
+arranca la API en http://127.0.0.1:8081/api y luego abre el cliente automáticamente.
+
+Si prefieres usar una API remota, en el login pulsa "▸ Configuración del servidor"
+y escribe la URL remota (por ejemplo https://tu-servidor.com/api).
+
+La base incluida está vacía de datos de negocio: usuarios, categorías, partidas y
+presupuestos iniciales sí están creados. Puedes empezar a capturar de inmediato.
+
+CONTENIDO
+---------
+- AVSF Control de Costos.exe : ejecutable portable (Electron).
+- php/                       : PHP portable (no requiere instalación).
+- api/                       : API local + base SQLite vacía.
+- resources/                 : código de la aplicación empaquetado.
+- locales/, DLLs, archivos .pak : dependencias de Electron/Chromium (no borrar).
+- INICIAR.bat                 : arranca la API local y abre la app.
+
+NOTAS PARA GITHUB
+-----------------
+El ejecutable supera los 100 MB; GitHub puede requerir Git LFS para subirlo.
+No subas archivos .env con secretos ni bases de datos con datos reales.
+
+Versión: 0.5.6
