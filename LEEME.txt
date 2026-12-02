@@ -11,6 +11,9 @@ CÓMO USARLA
    - La app inicia automáticamente su servidor local en `http://127.0.0.1:8081/api`.
    - No hay que escribir ningún dominio ni configurar servidores.
 4. En la pantalla de acceso, ingresa tus credenciales.
+   - Es tu primer acceso: la app te pedirá cambiar la contraseña inicial.
+   - Después de guardarla, vuelve al login e ingresa con la NUEVA contraseña.
+   Usuarios iniciales (si la base está recién creada):
        admin@avsf.mx    / Avsf2026!
        captura1@avsf.mx / Avsf2026!
        captura2@avsf.mx / Avsf2026!
