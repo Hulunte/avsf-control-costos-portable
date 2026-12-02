@@ -15,6 +15,8 @@ Descarga el archivo `AVSF-Control-de-Costos-Portable.zip` desde la pestaña
    - La app inicia automáticamente su servidor local en `http://127.0.0.1:8081/api`.
    - No hay que configurar dominios ni servidores remotos.
 3. Inicia sesión con los usuarios iniciales:
+   - Si es tu primer acceso, la app te pedirá cambiar la contraseña inicial.
+   - Tras guardarla, vuelve al login e ingresa con la **nueva** contraseña.
 
 | Correo | Contraseña |
 |---|---|
