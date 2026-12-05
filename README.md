@@ -1,6 +1,6 @@
 # AVSF Control de Costos — Portable para Windows
 
-Versión portable de **AVSF Control de Costos** (v0.6.0): no requiere instalación.
+Versión portable de **AVSF Control de Costos** (v0.6.1): no requiere instalación.
 Incluye el cliente Electron, PHP portable, la API local y una base SQLite vacía.
 
 ## Descargar
