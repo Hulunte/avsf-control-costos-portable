@@ -1,6 +1,6 @@
 # AVSF Control de Costos — Portable para Windows
 
-Versión portable de **AVSF Control de Costos** (v0.6.2): no requiere instalación.
+Versión portable de **AVSF Control de Costos** (v0.6.4): no requiere instalación.
 Incluye el cliente Electron, PHP portable, la API local y una base SQLite vacía.
 
 ## Descargar
@@ -45,6 +45,9 @@ cualquier dato de prueba que hayas capturado.
 ## Notas
 
 - La API local usa `127.0.0.1:8081`. Si ese puerto está ocupado, cierra el programa que lo usa.
+- Catálogo con selectores de presupuesto y ubicación; plantilla base en Ubicaciones para autocompletar ranchos nuevos.
+- Apartado **Impresión de Excel** con vista previa, impresión y descarga.
+- Login con botón para mostrar contraseña y selector de usuarios recordados.
 - Si prefieres una API remota, en el login abre **Configuración del servidor** y escribe su URL.
 - Los binarios se publican como asset de un Release para evitar límites de tamaño de Git.
 
