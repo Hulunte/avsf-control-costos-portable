@@ -8,21 +8,21 @@ CÓMO USARLA
 1. Extrae el ZIP (si descargaste el archivo comprimido).
 2. Abre la carpeta Portable.
 3. Ejecuta "AVSF Control de Costos.exe" (o INICIAR.bat).
-   - La app inicia automáticamente su servidor local en `http://127.0.0.1:8081/api`.
+   - La app inicia automáticamente su servidor local en el puerto guardado en `api-port.json`.
    - No hay que escribir ningún dominio ni configurar servidores.
 4. En la pantalla de acceso, ingresa tus credenciales.
    - Es tu primer acceso: la app te pedirá cambiar la contraseña inicial.
    - Después de guardarla, vuelve al login e ingresa con la NUEVA contraseña.
    Usuarios iniciales (si la base está recién creada):
-       admin@avsf.mx    / Avsf2026!
-       captura1@avsf.mx / Avsf2026!
-       captura2@avsf.mx / Avsf2026!
+       admin@avsf.mx    / [REDACTED]
+       captura1@avsf.mx / [REDACTED]
+       captura2@avsf.mx / [REDACTED]
 
 IMPORTANTE
 ----------
 Esta versión INCLUYE un servidor API local (PHP portable + SQLite) y una base vacía.
 No necesitas instalar PHP, MySQL ni configurar nada: ejecuta INICIAR.bat y la app
-arranca la API en http://127.0.0.1:8081/api y luego abre el cliente automáticamente.
+arranca la API en el puerto de `api-port.json` y luego abre el cliente automáticamente.
 
 Si prefieres usar una API remota, en el login pulsa "▸ Configuración del servidor"
 y escribe la URL remota (por ejemplo https://tu-servidor.com/api).
@@ -32,6 +32,7 @@ presupuestos iniciales sí están creados. Puedes empezar a capturar de inmediat
 
 CONTENIDO
 ---------
+- Actualizaciones/            : ZIPs de actualización incremental.
 - AVSF Control de Costos.exe : ejecutable portable (Electron).
 - php/                       : PHP portable (no requiere instalación).
 - api/                       : API local + base SQLite vacía.
@@ -44,4 +45,5 @@ NOTAS PARA GITHUB
 El ejecutable supera los 100 MB; GitHub puede requerir Git LFS para subirlo.
 No subas archivos .env con secretos ni bases de datos con datos reales.
 
-Versión: 0.6.4
+Versión: 0.6.5
+Release: https://github.com/Hulunte/avsf-control-costos-portable/releases/tag/v0.6.5
