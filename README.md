@@ -1,4 +1,4 @@
-# AVSF — Control de Costos Agrícolas (v0.6.5)
+# AVSF — Control de Costos Agrícolas (v0.6.6)
 
 Aplicación de escritorio (Windows) + API para **Agrícola Vita Santa Fe**: captura de
 catálogo, gastos, ventas y personal por rancho, con resumen de costos/rentabilidad que
@@ -22,7 +22,7 @@ No hace falta re-analizar el Excel ni redescubrir el entorno: todo está en esos
 ## Estructura
 ```
 App/
-├── client/            Cliente Electron 44 + React 19 (electron-vite) — v0.6.5
+├── client/            Cliente Electron 44 + React 19 (electron-vite) — v0.6.6
 │   ├── src/main/      proceso principal (ventana, IPC, CSP, candado de instancia)
 │   ├── src/preload/   puente contextBridge (window.avsf.*)
 │   ├── src/renderer/  React: perfiles, presupuestos, compras, catálogos y reportes
@@ -63,7 +63,7 @@ npm run dev        # Electron en modo dev
 npm run web        # renderer en navegador (para pruebas rápidas de UI)
 npm run build      # compila a out/
 npm test           # 108 pruebas de finanzas, gráficas, Excel, wiring, perfiles, presupuestos, partidas, compras y resumen
-npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.5.exe (NSIS)
+npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.6.exe (NSIS)
 AVSF_API=http://127.0.0.1:8081/api AVSF_EMAIL=admin@avsf.mx AVSF_PASSWORD=... \
   node tests/test-excel-export.mjs            # integración Excel de solo lectura
 ```
@@ -108,8 +108,7 @@ proteger `scripts/` y `sql/`. En la app: login → ▸ Configuración del servid
 de la API alojada. Ver también `docs/PROJECT_CONTEXT.md` (límites del hosting).
 
 
-## v0.6.5
+## v0.6.6
 
-- Catálogo con clientes y jerarquía de productos/categorías.
-- Ventas con pagos parciales, cobros pendientes y KPI en el dashboard.
-- Selectores con búsqueda, IVA 16% por defecto y mejoras de interfaz.
+- Precios de partidas por producto con buscador y filas sin precio deshabilitadas.
+- Ajustes visuales del catálogo y corrección del doble borde en el buscador.
