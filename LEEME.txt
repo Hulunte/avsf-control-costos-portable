@@ -45,5 +45,5 @@ NOTAS PARA GITHUB
 El ejecutable supera los 100 MB; GitHub puede requerir Git LFS para subirlo.
 No subas archivos .env con secretos ni bases de datos con datos reales.
 
-Versión: 0.6.5
-Release: https://github.com/Hulunte/avsf-control-costos-portable/releases/tag/v0.6.5
+Versión: 0.6.6
+Release: https://github.com/Hulunte/avsf-control-costos-portable/releases/tag/v0.6.6
