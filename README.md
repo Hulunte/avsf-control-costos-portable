@@ -64,6 +64,7 @@ npm run web        # renderer en navegador (para pruebas rápidas de UI)
 npm run build      # compila a out/
 npm test           # 108 pruebas de finanzas, gráficas, Excel, wiring, perfiles, presupuestos, partidas, compras y resumen
 npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.6.exe (NSIS)
+npm run dist:signed # igual, pero exige certificado de código (WIN_CSC_LINK / WIN_CSC_KEY_PASSWORD)
 AVSF_API=http://127.0.0.1:8081/api AVSF_EMAIL=admin@avsf.mx AVSF_PASSWORD=... \
   node tests/test-excel-export.mjs            # integración Excel de solo lectura
 ```
@@ -106,9 +107,3 @@ AVSF_API=http://127.0.0.1:8081/api AVSF_EMAIL=admin@avsf.mx AVSF_PASSWORD=... \
 `scripts/DEPLOY.md` — crear BD en cPanel, subir `api/`, configurar `.env`, SSL,
 proteger `scripts/` y `sql/`. En la app: login → ▸ Configuración del servidor → URL
 de la API alojada. Ver también `docs/PROJECT_CONTEXT.md` (límites del hosting).
-
-
-## v0.6.6
-
-- Precios de partidas por producto con buscador y filas sin precio deshabilitadas.
-- Ajustes visuales del catálogo y corrección del doble borde en el buscador.
