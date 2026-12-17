@@ -18,6 +18,23 @@ CÓMO USARLA
        captura1@avsf.mx / [REDACTED]
        captura2@avsf.mx / [REDACTED]
 
+ADVERTENCIA DE WINDOWS / SMARTSCREEN
+------------------------------------
+Si Windows muestra “Windows no puede comprobar la procedencia de esta aplicación”,
+sigue estos pasos antes de ejecutar:
+
+1. Clic derecho sobre "AVSF Control de Costos.exe".
+2. Propiedades → pestaña General.
+3. Si aparece "Desbloquear", márcalo y pulsa Aplicar / Aceptar.
+4. Ejecuta el archivo. Si aparece SmartScreen: Más información → Ejecutar de todos modos.
+
+También puedes desbloquearlo desde PowerShell:
+   Unblock-File -Path "C:\Ruta\AVSF Control de Costos.exe"
+
+Esta versión se distribuye sin firma de código: el aviso no significa que el archivo
+esté infectado, sino que Windows aún no reconoce al editor. La versión firmada con
+certificado EV/OV se publicará cuando se configure la firma.
+
 IMPORTANTE
 ----------
 Esta versión INCLUYE un servidor API local (PHP portable + SQLite) y una base vacía.
@@ -46,4 +63,3 @@ El ejecutable supera los 100 MB; GitHub puede requerir Git LFS para subirlo.
 No subas archivos .env con secretos ni bases de datos con datos reales.
 
 Versión: 0.6.6
-Release: https://github.com/Hulunte/avsf-control-costos-portable/releases/tag/v0.6.6
