@@ -1,4 +1,4 @@
-# AVSF — Control de Costos Agrícolas (v0.6.6)
+# AVSF — Control de Costos Agrícolas (v0.6.7)
 
 Aplicación de escritorio (Windows) + API para **Agrícola Vita Santa Fe**: captura de
 catálogo, gastos, ventas y personal por rancho, con resumen de costos/rentabilidad que
@@ -22,7 +22,7 @@ No hace falta re-analizar el Excel ni redescubrir el entorno: todo está en esos
 ## Estructura
 ```
 App/
-├── client/            Cliente Electron 44 + React 19 (electron-vite) — v0.6.6
+├── client/            Cliente Electron 44 + React 19 (electron-vite) — v0.6.7
 │   ├── src/main/      proceso principal (ventana, IPC, CSP, candado de instancia)
 │   ├── src/preload/   puente contextBridge (window.avsf.*)
 │   ├── src/renderer/  React: perfiles, presupuestos, compras, catálogos y reportes
@@ -63,7 +63,7 @@ npm run dev        # Electron en modo dev
 npm run web        # renderer en navegador (para pruebas rápidas de UI)
 npm run build      # compila a out/
 npm test           # 108 pruebas de finanzas, gráficas, Excel, wiring, perfiles, presupuestos, partidas, compras y resumen
-npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.6.exe (NSIS)
+npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.7.exe (NSIS)
 npm run dist:signed # igual, pero exige certificado de código (WIN_CSC_LINK / WIN_CSC_KEY_PASSWORD)
 AVSF_API=http://127.0.0.1:8081/api AVSF_EMAIL=admin@avsf.mx AVSF_PASSWORD=... \
   node tests/test-excel-export.mjs            # integración Excel de solo lectura
