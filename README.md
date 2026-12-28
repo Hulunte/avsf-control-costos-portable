@@ -1,4 +1,4 @@
-# AVSF — Control de Costos Agrícolas (v0.6.7)
+# AVSF — Control de Costos Agrícolas (v0.6.8)
 
 Aplicación de escritorio (Windows) + API para **Agrícola Vita Santa Fe**: captura de
 catálogo, gastos, ventas y personal por rancho, con resumen de costos/rentabilidad que
@@ -22,7 +22,7 @@ No hace falta re-analizar el Excel ni redescubrir el entorno: todo está en esos
 ## Estructura
 ```
 App/
-├── client/            Cliente Electron 44 + React 19 (electron-vite) — v0.6.7
+├── client/            Cliente Electron 44 + React 19 (electron-vite) — v0.6.8
 │   ├── src/main/      proceso principal (ventana, IPC, CSP, candado de instancia)
 │   ├── src/preload/   puente contextBridge (window.avsf.*)
 │   ├── src/renderer/  React: perfiles, presupuestos, compras, catálogos y reportes
@@ -63,7 +63,7 @@ npm run dev        # Electron en modo dev
 npm run web        # renderer en navegador (para pruebas rápidas de UI)
 npm run build      # compila a out/
 npm test           # 108 pruebas de finanzas, gráficas, Excel, wiring, perfiles, presupuestos, partidas, compras y resumen
-npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.7.exe (NSIS)
+npm run dist       # empaqueta: dist/win-unpacked/ + Setup 0.6.8.exe (NSIS)
 npm run dist:signed # igual, pero exige certificado de código (WIN_CSC_LINK / WIN_CSC_KEY_PASSWORD)
 AVSF_API=http://127.0.0.1:8081/api AVSF_EMAIL=admin@avsf.mx AVSF_PASSWORD=... \
   node tests/test-excel-export.mjs            # integración Excel de solo lectura
@@ -72,9 +72,9 @@ AVSF_API=http://127.0.0.1:8081/api AVSF_EMAIL=admin@avsf.mx AVSF_PASSWORD=... \
 ## Usuarios de prueba (BD recién sembrada)
 | Email | Rol | Clave inicial (la app pide cambiarla al 1er acceso) |
 |---|---|---|
-| admin@avsf.mx | administrador | [REDACTED] |
-| captura1@avsf.mx | capturista | [REDACTED] |
-| captura2@avsf.mx | capturista | [REDACTED] |
+| admin@avsf.mx | administrador | Avsf2026! |
+| captura1@avsf.mx | capturista | Avsf2026! |
+| captura2@avsf.mx | capturista | Avsf2026! |
 
 ## Funcionalidades por versión
 - **0.1.0** — Fase 1: API completa (ranchos, catálogo, gastos, ventas, personal, resumen, JWT).
