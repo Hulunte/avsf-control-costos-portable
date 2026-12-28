@@ -14,9 +14,9 @@ CÓMO USARLA
    - Es tu primer acceso: la app te pedirá cambiar la contraseña inicial.
    - Después de guardarla, vuelve al login e ingresa con la NUEVA contraseña.
    Usuarios iniciales (si la base está recién creada):
-       admin@avsf.mx    / [REDACTED]
-       captura1@avsf.mx / [REDACTED]
-       captura2@avsf.mx / [REDACTED]
+       admin@avsf.mx    / Avsf2026!
+       captura1@avsf.mx / Avsf2026!
+       captura2@avsf.mx / Avsf2026!
 
 ADVERTENCIA DE WINDOWS / SMARTSCREEN
 ------------------------------------
@@ -62,4 +62,4 @@ NOTAS PARA GITHUB
 El ejecutable supera los 100 MB; GitHub puede requerir Git LFS para subirlo.
 No subas archivos .env con secretos ni bases de datos con datos reales.
 
-Versión: 0.6.7
+Versión: 0.6.8
